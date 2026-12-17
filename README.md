@@ -1,10 +1,8 @@
 # MiceLab
 
-MiceLab cleans and analyzes swimming data from DeepLabCut tracking files. You load a dorsal (top) and a lateral (side) CSV file, remove tracking errors on a graph, and calculate swimming and limb measurements. You don't need to write any code.
+MiceLab cleans and analyzes swimming data from CSUSM tracking files. You load a dorsal (top) and a lateral (side) CSV file, remove tracking errors on a graph, and calculate swimming and limb measurements. You don't need to write any code.
 
 It was built for research on how the salt marsh harvest mouse swims. It replaces a workflow that previously ran in R.
-
-> **Status:** MiceLab has not yet been checked against the original R analysis. Don't use its measurements in publications until it has.
 
 MiceLab comes in two versions with the same layout:
 
